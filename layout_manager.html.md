@@ -2,7 +2,7 @@
 
 Once words have been added to the visualization, you need to select how those words are laid out on the screen. The layout managers (found under the layout tab in the main menu) will help with this. There are a number of different ways to lay out different words.
 
-    Random L* ayout: Each word is independently placed in a random location on the screen.
+*    Random Layout: Each word is independently placed in a random location on the screen.
 *     Grid Layout: Attempt to evenly distribute nodes on the screen. Order is random but nodes placed in a grid pattern.
 *     Word Centered Layout: When it starts it will ask for a similarity measurement and then a word. It will then place the given word in the center and all other words at a distance relative to the similarity with the word in the center. The angle is selected randomly.
 *     MDS Layout: Will ask for similarity measure. Will then perform multidimensional scaling on the nodes. This will result in words which are more similar, being closer together.
